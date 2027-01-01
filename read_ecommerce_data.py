@@ -47,6 +47,21 @@ def main() -> None:
         print("\n6. Duplicate rows:")
         print(df.duplicated().sum())
 
+        # 7. Data types of specific columns
+        print(df["quantity"].dtype)
+
+        #8. Unique values in the 'quantity' column
+        print(df["quantity"].unique())
+        #9. unique value counts in the 'quantity' column
+        print(df["quantity"].value_counts(dropna=False))
+
+        #10. Quantity count
+        print("Quantity count:", df["quantity"].count())
+
+        print("Total rows:", len(df))
+
+        print("All quantity values:")
+        print(df["quantity"].value_counts(dropna=False).sum())
 
 if __name__ == "__main__":
     main()
